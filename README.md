@@ -13,7 +13,7 @@ This educational repository features a simple expense tracker demonstrating some
 
 ## 📊 About
 
-This Go program summarizes a set of sample expenses, showing spending by category, the total compared with a budget, the largest expense, and the budget remaining. The program models expenses with a description, amount, and category. A `Summary` accumulates the total and per-category amounts, and keeps track of the largest expense as each sample expense is added.
+This Go program summarizes sample expenses, showing spending by category, the total compared with a budget, the largest expense, and the remaining budget. The program models expenses with a description, amount, and category. A `Summary` accumulates the total and per-category amounts and tracks the largest expense as each sample expense is added.
 
 ### 🔄 Workflow
 
